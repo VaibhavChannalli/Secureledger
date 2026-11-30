@@ -165,7 +165,3 @@ src/main/java/com/secureledger/
 - OpenAPI docs via springdoc
 - Per-user rate limiting on transfer endpoints
 - Publishing a domain event on each committed transfer, for downstream consumers such as fraud detection
-
-## License
-
-MIT. See [LICENSE](LICENSE).
